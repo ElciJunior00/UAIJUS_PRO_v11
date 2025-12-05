@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { 
+      width: 320px; 
+      padding: 0; 
+      margin: 0;
+      background: #0f172a; 
+      color: #f8fafc; 
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    }
+    .header {
+      background: #1e293b;
+      padding: 16px;
+      border-bottom: 1px solid #334155;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .logo-icon {
+      color: #6366f1;
+      font-weight: bold;
+      font-size: 20px;
+    }
+    .title {
+      font-weight: 600;
+      font-size: 16px;
+      color: #f1f5f9;
+    }
+    .content {
+      padding: 20px;
+    }
+    .info-text {
+      font-size: 13px;
+      color: #94a3b8;
+      margin-bottom: 20px;
+      line-height: 1.4;
+    }
+    button { 
+      background: linear-gradient(135deg, #6366f1, #4f46e5); 
+      border: none; 
+      padding: 12px; 
+      width: 100%; 
+      color: white; 
+      border-radius: 8px; 
+      cursor: pointer; 
+      font-weight: 600;
+      font-size: 14px;
+      transition: opacity 0.2s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    button:hover { opacity: 0.9; }
+    button:disabled { background: #475569; cursor: not-allowed; }
+    
+    .status { 
+      margin-top: 16px; 
+      font-size: 12px; 
+      padding: 10px; 
+      border-radius: 6px; 
+      display: none; 
+      text-align: center;
+    }
+    .status.success { background: rgba(16, 185, 129, 0.1); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.2); }
+    .status.error { background: rgba(244, 63, 94, 0.1); color: #fb7185; border: 1px solid rgba(244, 63, 94, 0.2); }
+    
+    .footer {
+      padding: 12px;
+      text-align: center;
+      font-size: 10px;
+      color: #475569;
+      border-top: 1px solid #1e293b;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <span class="logo-icon">⚖️</span>
+    <span class="title">UAIJUS PRO</span>
+  </div>
+  
+  <div class="content">
+    <p class="info-text">
+      Navegue até a página do processo (PJe/EPROC) e clique abaixo para enviar os dados diretamente para análise.
+    </p>
+    
+    <button id="captureBtn">
+      <span>🚀</span> Analisar Processo
+    </button>
+    
+    <div id="status" class="status"></div>
+  </div>
+
+  <div class="footer">
+    Versão 3.1.0 • Integração Segura
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

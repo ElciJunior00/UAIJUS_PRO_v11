@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "UaiJus Pro - Captura Inteligente",
+  "version": "3.1.0",
+  "description": "Captura dados processuais e remete ao sistema UAIJUS PRO.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "notifications"
+  ],
+  "host_permissions": [
+    "https://pje.tjmg.jus.br/*",
+    "http://localhost:5173/*",
+    "https://*.googleusercontent.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
